@@ -1,5 +1,8 @@
 This is a homebrew Fender Princeton, made from scratch. My build is actually for the Fender Princeton Reverb, but with the reverb and tremolo circuits removed to make things simpler. Also, because I don't really need or want those two features. 
-The result is a basic guitar amplifier that includes two 6V6 power tubes, a 5AR4 rectifier tube, and two 12AX7 preamp tubes. This is the circuit here. 
+The result is a basic guitar amplifier that includes two 6V6 power tubes, a 5AR4 rectifier tube, and two 12AX7 preamp tubes. I was able to source some good teflon-coated wire from Apex Jr's electornic surplus store on ebay. I also made the
+eyelet boards from scratch using FR4 material, a punch, and a small anvil to mushroom over the eyelets.
+
+This is the circuit here. 
 
 https://robrobinette.com/AA1164_Princeton_Reverb_With_Reverb_and_Tremolo_Deleted.htm
 
